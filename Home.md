@@ -3,7 +3,6 @@ Welcome to the ProjectDazza wiki!
 # Important Links
 ## Continuous Delivery
 * [Continuous delivery to Azure using Visual Studio Team Services and Git](https://azure.microsoft.com/en-us/documentation/articles/cloud-services-continuous-delivery-use-vso-git/)
-
 * [Migrate a repository from GitHub to Visual Studio Online](http://blog.nwcadence.com/migrate-repository-github-visual-studio-online/)
 
 ## ReadyRoll

@@ -8,3 +8,4 @@ Welcome to the ProjectDazza wiki!
 ## ReadyRoll
 * [Tutorial: Entity Framework Integration](https://documentation.red-gate.com/display/RR1/Tutorial%3A+Entity+Framework+Integration)
 * [Continuous Integration and Deployment](https://documentation.red-gate.com/display/RR1/Continuous+Integration+and+Deployment)
+* [Installing on build agents](https://documentation.red-gate.com/display/RR1/Installing#Installing-Installingonyourbuildagents)
